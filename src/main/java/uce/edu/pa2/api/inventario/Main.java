@@ -23,6 +23,7 @@ public class Main {
             this.inventarioService.procesarSalida(laptop);
 
             return 0;
+
         }
     }
 }
